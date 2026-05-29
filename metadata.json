@@ -1,0 +1,6 @@
+{
+  "name": "Straw Hat Weather Pose",
+  "description": "Navigate the Grand Line with Luffy and Nami. Explore live weather stats, styling advice, travel schedules, and satellite tracking with high-contrast pirate maps and photo vision coordinate tracking.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
